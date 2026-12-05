@@ -966,7 +966,10 @@ const TEMPLATES: Record<TemplateKey, React.FC<TemplateProps>> = {
 const ShotView: React.FC<{shot: Shot; index: number; durationInFrames: number}> = ({shot, index, durationInFrames}) => {
   const frame = useCurrentFrame();
   const p = durationInFrames > 1 ? frame / (durationInFrames - 1) : 0;
-  const zoom = interpolate(frame, [0, durationInFrames], [1, 1.045], {extrapolateRight: 'clamp'});
+  // No zoom: the CSS scale() on the scene div triggers a SwiftShader
+  // compositing artifact in `remotion render` (scene paints tiled/duplicated,
+  // verified on SpyScene shots; `remotion still` is unaffected). Keep 1.
+  const zoom = 1;
   const captionIn = interpolate(frame, [0, 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const captionY = interpolate(frame, [0, 10], [26, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const Template = TEMPLATES[classifyTemplate(shot)];
