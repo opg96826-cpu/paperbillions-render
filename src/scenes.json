@@ -1,0 +1,2132 @@
+[
+ {
+  "id": 1,
+  "text": "Inside a dim restaurant in Singapore, two people sit across a table set with white linen and wine.",
+  "visual": "Dim restaurant, two paper figures seated across a white-linen table with wine glasses, wide shot.",
+  "dramatized": true
+ },
+ {
+  "id": 2,
+  "text": "One is Jensen Huang, founder and CEO of Nvidia, the company that became the most valuable on Earth.",
+  "visual": "Close-up of Jensen Huang, black leather jacket, serious face, subtle chip logo behind him.",
+  "dramatized": true
+ },
+ {
+  "id": 3,
+  "text": "The other is Alice Huang \u2014 no relation \u2014 who runs one of his largest customers.",
+  "visual": "Alice Huang in dark blazer, holding a document, seated opposite Jensen at the table.",
+  "dramatized": true
+ },
+ {
+  "id": 4,
+  "text": "\"A toast,\" Jensen says, raising his glass.",
+  "visual": "Jensen raises a wine glass high, toast gesture, candlelight flicker on paper.",
+  "dramatized": true
+ },
+ {
+  "id": 5,
+  "text": "\"To customers.",
+  "visual": "Both raise glasses toward each other, table set with linen, warm muted tones.",
+  "dramatized": true
+ },
+ {
+  "id": 6,
+  "text": "To friends.",
+  "visual": "Jensen and Alice smile, glasses clink, friendly atmosphere in paper cutout style.",
+  "dramatized": true
+ },
+ {
+  "id": 7,
+  "text": "To the future.\"",
+  "visual": "Wide shot, both look forward, a paper sun rising behind the restaurant window.",
+  "dramatized": true
+ },
+ {
+  "id": 8,
+  "text": "Across the street, American agents adjust a telephoto lens.",
+  "visual": "Across the street, two grey-suited agents adjust a telephoto lens on a tripod.",
+  "dramatized": true
+ },
+ {
+  "id": 9,
+  "text": "They know exactly who Alice Huang is. Jensen has no idea.",
+  "visual": "Split-screen: agents with binoculars on left, Jensen oblivious drinking wine on right.",
+  "dramatized": true
+ },
+ {
+  "id": 10,
+  "text": "According to a US intelligence memo and press reporting, her company was moving billions of dollars of his most advanced chips",
+  "visual": "Paper stacks of money and advanced chips on a desk, documents with arrows between them.",
+  "dramatized": true
+ },
+ {
+  "id": 11,
+  "text": "the kind the United States has banned from export to China.",
+  "visual": "A stamp reading 'BANNED' over a chip, map of China in background muted red.",
+  "dramatized": true
+ },
+ {
+  "id": 12,
+  "text": "This is the story of how China got a spy into that seat, and who was watching.",
+  "visual": "Alice as a spy silhouette in one window, agents watching from across the street.",
+  "dramatized": true
+ },
+ {
+  "id": 13,
+  "text": "It starts with a phone call from Washington.",
+  "visual": "A paper rotary phone on a desk, Washington Capitol silhouette in background.",
+  "dramatized": false
+ },
+ {
+  "id": 14,
+  "text": "But to understand why that call mattered, you need to know who picked it up.",
+  "visual": "Close-up of a hand picking up the phone receiver, paper fingers on plastic.",
+  "dramatized": false
+ },
+ {
+  "id": 15,
+  "text": "Because the man in the leather jacket did not start at the top.",
+  "visual": "Jensen in leather jacket at the bottom of a tall ladder, looking up.",
+  "dramatized": false
+ },
+ {
+  "id": 16,
+  "text": "He started in a bathroom in Kentucky",
+  "visual": "A small bathroom with a toilet, mop, and bucket, tiled paper walls.",
+  "dramatized": false
+ },
+ {
+  "id": 17,
+  "text": "scrubbing toilets for a hundred teenage boys at a reform school he never meant to attend.",
+  "visual": "Jensen scrubbing a toilet, a row of sinks behind him, many boys' footprints.",
+  "dramatized": false
+ },
+ {
+  "id": 18,
+  "text": "That's how a kid from Taiwan ended up running the most important chip company in the world.",
+  "visual": "A paper airplane from Taiwan lands on a glowing chip, globe in background.",
+  "dramatized": false
+ },
+ {
+  "id": 19,
+  "text": "Jensen's story begins in Taiwan.",
+  "visual": "A simple map of Taiwan with a small house marker, muted green and blue.",
+  "dramatized": false
+ },
+ {
+  "id": 20,
+  "text": "At nine, he and his older brother were put on a plane to relatives in America.",
+  "visual": "Two young paper boys with suitcases boarding a plane, parents waving below.",
+  "dramatized": false
+ },
+ {
+  "id": 21,
+  "text": "To pay for a good school, his parents sold almost everything they owned.",
+  "visual": "Parents selling furniture, a 'For Sale' sign, empty shelves in background.",
+  "dramatized": false
+ },
+ {
+  "id": 22,
+  "text": "What the relatives actually signed them up for was Oneida Baptist Institute",
+  "visual": "A strict brick school building with a sign reading 'Oneida Baptist Institute'.",
+  "dramatized": false
+ },
+ {
+  "id": 23,
+  "text": "a strict boarding school in Kentucky that was, in reality, a reform school for troubled kids.",
+  "visual": "The school with a barbed-wire fence, stern-looking building, grey sky.",
+  "dramatized": false
+ },
+ {
+  "id": 24,
+  "text": "His brother was sent to work the tobacco fields.",
+  "visual": "An older brother in a tobacco field, plants tall around him, sun overhead.",
+  "dramatized": false
+ },
+ {
+  "id": 25,
+  "text": "Jensen got the bathrooms \u2014 a hundred teenage boys' worth of bathrooms, every single day.",
+  "visual": "Jensen with a mop, a long row of toilets, bucket at his feet.",
+  "dramatized": false
+ },
+ {
+  "id": 26,
+  "text": "His roommate was seventeen \u2014 covered in tattoos and knife scars",
+  "visual": "A teenage roommate with tattoos and knife scars on arms, sitting on a bed.",
+  "dramatized": false
+ },
+ {
+  "id": 27,
+  "text": "taped up from his latest fight, the toughest kid in the school.",
+  "visual": "The roommate with bandages on his face and arms, tough expression, paper texture.",
+  "dramatized": false
+ },
+ {
+  "id": 28,
+  "text": "And he could not read.",
+  "visual": "The roommate staring at an open book with blank pages, confusion on his face.",
+  "dramatized": false
+ },
+ {
+  "id": 29,
+  "text": "One night Jensen offered: \"I could teach you to read.\"",
+  "visual": "Jensen points at the book, offering to teach, roommate looks skeptical.",
+  "dramatized": false
+ },
+ {
+  "id": 30,
+  "text": "The roommate looked at the small kid with the mop.",
+  "visual": "The tall roommate looks down at small Jensen holding a mop, contrast in size.",
+  "dramatized": false
+ },
+ {
+  "id": 31,
+  "text": "\"And I'll teach you the bench press.\"",
+  "visual": "The roommate points to a bench press in the corner of the dorm room.",
+  "dramatized": false
+ },
+ {
+  "id": 32,
+  "text": "They shook on it: reading lessons for bench-press lessons.",
+  "visual": "Two hands shaking in agreement, a book and a barbell beside them.",
+  "dramatized": false
+ },
+ {
+  "id": 33,
+  "text": "Decades later, Jensen Huang gave Oneida Baptist Institute two million dollars for a new building.",
+  "visual": "A large paper check for two million dollars, school building in background.",
+  "dramatized": false
+ },
+ {
+  "id": 34,
+  "text": "They named it Huang Hall \u2014 the boy who cleaned its bathrooms put his name on the front door.",
+  "visual": "A new building with a sign 'Huang Hall' above the front door, proud Jensen.",
+  "dramatized": false
+ },
+ {
+  "id": 35,
+  "text": "At fifteen, Jensen took the graveyard shift at a Denny's\u2014the only job that would take a kid with no experience. He started on dishes.",
+  "visual": "A Denny's diner at night, Jensen at a sink washing dishes, moonlight through window.",
+  "dramatized": false
+ },
+ {
+  "id": 36,
+  "text": "After a few months, he asked the manager if he could move up.",
+  "visual": "Jensen talks to a manager in an apron, pointing toward the dining area.",
+  "dramatized": false
+ },
+ {
+  "id": 37,
+  "text": "The manager said, \"You want to be a busboy? Fine.",
+  "visual": "Manager points at a busboy cart, saying 'Fine', Jensen nods.",
+  "dramatized": false
+ },
+ {
+  "id": 38,
+  "text": "But you still do dishes when the rush hits.\"",
+  "visual": "A rush hour scene, dishes piling up, Jensen scrubbing frantically between tables.",
+  "dramatized": false
+ },
+ {
+  "id": 39,
+  "text": "Jensen nodded, took the busboy apron, and kept scrubbing between tables.",
+  "visual": "Jensen wearing a busboy apron, carrying a tray, still holding a scrub brush.",
+  "dramatized": false
+ },
+ {
+  "id": 40,
+  "text": "He asked again, \"What about waiter?\" The manager laughed.",
+  "visual": "Manager laughs, waving a hand, Jensen stands with a hopeful expression.",
+  "dramatized": false
+ },
+ {
+  "id": 41,
+  "text": "\"Waiter's for the guys who've been here a year. You're still doing dishes.\"",
+  "visual": "Manager crosses arms, pointing at a clock, Jensen still at the sink.",
+  "dramatized": false
+ },
+ {
+  "id": 42,
+  "text": "So Jensen did dishes, then busboy, then\u2014when luck held\u2014waiter, then right back to dishes when the morning crowd came in.",
+  "visual": "A paper timeline: dishes, busboy, waiter, back to dishes as morning crowd arrives.",
+  "dramatized": false
+ },
+ {
+  "id": 43,
+  "text": "In 1993, he walked back into a Denny's \u2014 not to bus tables, but to start a company.",
+  "visual": "Jensen walks into a Denny's, not in apron but holding papers, determined look.",
+  "dramatized": false
+ },
+ {
+  "id": 44,
+  "text": "In a corner booth in East San Jose",
+  "visual": "A corner booth with red vinyl seats, a window showing East San Jose street.",
+  "dramatized": false
+ },
+ {
+  "id": 45,
+  "text": "Jensen and two engineer friends, Chris Malachowsky and Curtis Priem, sketched a chip for 3D graphics on napkins.",
+  "visual": "Three men at the booth, napkins covered in chip sketches, coffee cups scattered.",
+  "dramatized": false
+ },
+ {
+  "id": 46,
+  "text": "Jensen liked the place because it was quieter than home, and the coffee was cheap.",
+  "visual": "Jensen sips cheap coffee, looks around the quiet diner, satisfied expression.",
+  "dramatized": false
+ },
+ {
+  "id": 47,
+  "text": "A waitress came over, pad in hand.",
+  "visual": "A waitress with a pad and pencil approaches the booth, paper apron.",
+  "dramatized": false
+ },
+ {
+  "id": 48,
+  "text": "\"You boys want some pancakes?",
+  "visual": "A plate of pancakes on the table, steam rising in paper curls.",
+  "dramatized": false
+ },
+ {
+  "id": 49,
+  "text": "It's the early bird special.\"",
+  "visual": "A small sign on the table reading 'Early Bird Special' with a rooster.",
+  "dramatized": false
+ },
+ {
+  "id": 50,
+  "text": "Jensen looked up from the napkin. \"No thanks.",
+  "visual": "Jensen looks up from the napkin, shaking his head politely.",
+  "dramatized": false
+ },
+ {
+  "id": 51,
+  "text": "We're ordering a graphics chip.\" The waitress blinked. \"A what?\"",
+  "visual": "Jensen points at the napkin, waitress blinks with a puzzled 'A what?' bubble.",
+  "dramatized": false
+ },
+ {
+  "id": 52,
+  "text": "Curtis pointed at the sketch. \"That.",
+  "visual": "Curtis points at the napkin sketch, a chip design visible, confident face.",
+  "dramatized": false
+ },
+ {
+  "id": 53,
+  "text": "We need three more coffees, please.\"",
+  "visual": "Curtis holds up three fingers, coffee pot on the table nearby.",
+  "dramatized": false
+ },
+ {
+  "id": 54,
+  "text": "She shrugged, wrote down \"3 coffees,\" and walked off.",
+  "visual": "Waitress shrugs, writes '3 coffees' on her pad, walks away.",
+  "dramatized": false
+ },
+ {
+  "id": 55,
+  "text": "Each founder put in two hundred dollars \u2014 six hundred total, roughly the price of a used couch.",
+  "visual": "Three stacks of two hundred dollars each, a used couch beside them for scale.",
+  "dramatized": false
+ },
+ {
+  "id": 56,
+  "text": "It nearly died: when its make-or-break chip finally shipped in 1997, Nvidia had about one month of payroll left.",
+  "visual": "A calendar showing 1997, a chip on a shipping box, one thin stack of money.",
+  "dramatized": false
+ },
+ {
+  "id": 57,
+  "text": "The unofficial motto became: \"Our company is thirty days from going out of business.\"",
+  "visual": "A paper sign on the office wall reading 'Our company is thirty days from going out of business'.",
+  "dramatized": false
+ },
+ {
+  "id": 58,
+  "text": "\"How long have we got?\" \"Thirty days.\"",
+  "visual": "Two men in an office, one asks 'How long?', the other holds up three fingers.",
+  "dramatized": false
+ },
+ {
+  "id": 59,
+  "text": "\"And if the new chip doesn't sell?\" \"Twenty-nine.\"",
+  "visual": "Same two men, one holds up two fingers, a countdown clock on the wall.",
+  "dramatized": false
+ },
+ {
+  "id": 60,
+  "text": "The chip sold \u2014 about a million of them in four months.",
+  "visual": "A bar graph showing a million chips sold, chips flying off the top, celebrations.",
+  "dramatized": false
+ },
+ {
+  "id": 61,
+  "text": "The trick that made Nvidia a giant is simple to picture.",
+  "visual": "Wide shot: Jensen points to a simple paper diagram of a chip, cream background.",
+  "dramatized": false
+ },
+ {
+  "id": 62,
+  "text": "A normal computer chip is one brilliant chef cooking a whole wedding dinner, one plate at a time.",
+  "visual": "Split-screen: one chef in paper kitchen serves one plate at a time, tiny chip symbol.",
+  "dramatized": false
+ },
+ {
+  "id": 63,
+  "text": "Nvidia's chip is ten thousand line cooks, each flipping one pancake at the very same moment.",
+  "visual": "Side-by-side: ten thousand paper line cooks each flip one pancake in perfect unison.",
+  "dramatized": false
+ },
+ {
+  "id": 64,
+  "text": "For video games, that meant explosions.",
+  "visual": "Close-up: paper video game console screen with flat orange, yellow explosion shapes bursting.",
+  "dramatized": false
+ },
+ {
+  "id": 65,
+  "text": "Then researchers noticed AI needs exactly that: millions of tiny sums, all at once.",
+  "visual": "Wide shot: scientist points at wall covered in tiny paper plus signs, all glowing softly.",
+  "dramatized": false
+ },
+ {
+  "id": 66,
+  "text": "ChatGPT was trained on a supercomputer built from tens of thousands of Nvidia chips",
+  "visual": "Top-down: giant paper supercomputer built from thousands of small Nvidia chips, ChatGPT bubble.",
+  "dramatized": false
+ },
+ {
+  "id": 67,
+  "text": "and suddenly every AI company on Earth was standing in the same line.",
+  "visual": "Wide shot: long paper queue of grey-suited AI agents stretching to horizon, all facing one direction.",
+  "dramatized": false
+ },
+ {
+  "id": 68,
+  "text": "A buyer called Nvidia's sales desk.",
+  "visual": "Split-screen: buyer in grey suit holds paper phone, Nvidia sales desk with headset.",
+  "dramatized": false
+ },
+ {
+  "id": 69,
+  "text": "\"I'd like one of everything.\" \"Take a number.\" \"What's my number?\" \"Forty thousand.",
+  "visual": "Split-screen: buyer holds paper ticket, salesperson holds number dispenser, large '40,000' sign.",
+  "dramatized": false
+ },
+ {
+  "id": 70,
+  "text": "That's your place in line.\"",
+  "visual": "Close-up: paper ticket with number 40,000, behind it a long queue of grey figures.",
+  "dramatized": false
+ },
+ {
+  "id": 71,
+  "text": "By 2025, about 86 of every 100 dollars spent on AI chips went to Nvidia.",
+  "visual": "Wide shot: paper pie chart, 86% slice green labeled Nvidia, 14% grey others.",
+  "dramatized": false
+ },
+ {
+  "id": 72,
+  "text": "In 2023, Denny's put a plaque on the booth, calling it \"the booth that launched a one-trillion-dollar company.\"",
+  "visual": "Close-up: paper Denny's booth with plaque reading 'the booth that launched a one-trillion-dollar company'.",
+  "dramatized": false
+ },
+ {
+  "id": 73,
+  "text": "At the party, Jensen put on an apron, balanced ten plates up his arm, and served the tables. \"Still remember how?\" \"Dishes first.\"",
+  "visual": "Wide shot: Jensen in paper apron balances ten plates up his arm, serves tables, Alice watches.",
+  "dramatized": false
+ },
+ {
+  "id": 74,
+  "text": "Two years later, Nvidia became the first company ever worth five trillion dollars.",
+  "visual": "Wide shot: giant paper number '5 trillion' rising above Nvidia logo, confetti shapes.",
+  "dramatized": false
+ },
+ {
+  "id": 75,
+  "text": "Every dollar the three founders put into that booth had become about eight billion.",
+  "visual": "Split-screen: one paper dollar bill transforms into stack of eight billion paper bills.",
+  "dramatized": false
+ },
+ {
+  "id": 76,
+  "text": "The kid who scrubbed the toilets in Kentucky now holds the key to artificial intelligence",
+  "visual": "Close-up: young Jensen in paper apron scrubs toilet, then key-shaped paper glows above him.",
+  "dramatized": false
+ },
+ {
+  "id": 77,
+  "text": "and when he talks about who should be allowed to buy his chips, Washington listens.",
+  "visual": "Wide shot: Jensen speaks at podium, navy-suited Washington officials lean forward listening.",
+  "dramatized": false
+ },
+ {
+  "id": 78,
+  "text": "Every AI lab on Earth needs this man. Then so do we.",
+  "visual": "Wide shot: row of paper AI lab buildings, each with a tiny Jensen figure at the door.",
+  "dramatized": false
+ },
+ {
+  "id": 79,
+  "text": "October 2022.",
+  "visual": "Close-up: paper calendar page, October 2022, a single red circle around the date.",
+  "dramatized": true
+ },
+ {
+  "id": 80,
+  "text": "The phone rang at Nvidia headquarters, and the voice on the other end was Washington's.",
+  "visual": "Split-screen: paper phone rings on desk, navy-suited Washington official on other end.",
+  "dramatized": true
+ },
+ {
+  "id": 81,
+  "text": "*\"Effective immediately, your highest-performance AI accelerators cannot be sold to China.\"",
+  "visual": "Close-up: official paper document with red stamp reading 'EFFECTIVE IMMEDIATELY' over China map.",
+  "dramatized": true
+ },
+ {
+  "id": 82,
+  "text": "*",
+  "visual": "Close-up: same document, red stamp over list of chip names, all crossed out.",
+  "dramatized": true
+ },
+ {
+  "id": 83,
+  "text": "Then came the follow-up: the slower chips, the ones Nvidia had designed specifically for the Chinese market to stay inside export rules",
+  "visual": "Split-screen: slower chip on left labeled 'designed for China', export rule book on right.",
+  "dramatized": true
+ },
+ {
+  "id": 84,
+  "text": "those were gone too.",
+  "visual": "Close-up: paper chip being dropped into a trash bin, red X stamped over it.",
+  "dramatized": true
+ },
+ {
+  "id": 85,
+  "text": "China was seventeen billion dollars a year.",
+  "visual": "Wide shot: tall stack of paper money labeled '$17B' with China flag, collapsing.",
+  "dramatized": true
+ },
+ {
+  "id": 86,
+  "text": "Thirteen percent of everything Nvidia sold. Was.",
+  "visual": "Pie chart: 13% slice red labeled China, rest grey, with 'WAS' stamped below.",
+  "dramatized": true
+ },
+ {
+  "id": 87,
+  "text": "*\"How many chips does a real AI need?\"",
+  "visual": "Close-up: question mark paper shape floating above a cluster of Nvidia chips.",
+  "dramatized": true
+ },
+ {
+  "id": 88,
+  "text": "* someone asked.",
+  "visual": "Close-up: grey-suited agent figure raises paper hand, question mark above head.",
+  "dramatized": true
+ },
+ {
+  "id": 89,
+  "text": "Tens of thousands.",
+  "visual": "Wide shot: grid of tiny paper chips, each labeled, thousands stretching to horizon.",
+  "dramatized": true
+ },
+ {
+  "id": 90,
+  "text": "*\"What does one cost?\"",
+  "visual": "Close-up: paper price tag with dollar sign and empty space, question mark beside it.",
+  "dramatized": true
+ },
+ {
+  "id": 91,
+  "text": "*",
+  "visual": "Close-up: same price tag, now filled with '$30,000' in bold paper numbers.",
+  "dramatized": true
+ },
+ {
+  "id": 92,
+  "text": "About thirty thousand dollars.",
+  "visual": "Close-up: paper price tag reading '$30,000' next to a single small chip.",
+  "dramatized": true
+ },
+ {
+  "id": 93,
+  "text": "A new car, per chip.",
+  "visual": "Split-screen: one chip on left, paper car on right, equals sign between them.",
+  "dramatized": true
+ },
+ {
+  "id": 94,
+  "text": "*\"And how many can China buy?\"",
+  "visual": "Close-up: paper question mark above a map of China with a chip silhouette.",
+  "dramatized": true
+ },
+ {
+  "id": 95,
+  "text": "*",
+  "visual": "Close-up: same map, question mark replaced by a large paper zero.",
+  "dramatized": true
+ },
+ {
+  "id": 96,
+  "text": "Zero.",
+  "visual": "Close-up: giant paper number '0' on cream background, single small chip crossed out.",
+  "dramatized": true
+ },
+ {
+  "id": 97,
+  "text": "By Jensen's own account, Nvidia's share of China's market went from ninety-five percent to zero.",
+  "visual": "Split-screen: bar chart drops from 95% to 0%, red arrow pointing down.",
+  "dramatized": true
+ },
+ {
+  "id": 98,
+  "text": "And he told Washington so every chance he got.",
+  "visual": "Wide shot: Jensen stands before navy-suited officials, holding paper chart, pointing emphatically.",
+  "dramatized": true
+ },
+ {
+  "id": 99,
+  "text": "*\"China's chipmakers are only nanoseconds behind.",
+  "visual": "Close-up: two paper stopwatches, one labeled China, one America, nearly identical times.",
+  "dramatized": true
+ },
+ {
+  "id": 100,
+  "text": "America has to go compete.\"",
+  "visual": "Wide shot: Jensen gestures at paper race track, America flag ahead, China flag close behind.",
+  "dramatized": true
+ },
+ {
+  "id": 101,
+  "text": "*",
+  "visual": "Close-up: paper podium with American flag, Jensen's hand raised in a fist.",
+  "dramatized": true
+ },
+ {
+  "id": 102,
+  "text": "So China could not buy the chips.",
+  "visual": "Close-up: paper chip with red X, behind it a closed gate labeled 'EXPORT BAN'.",
+  "dramatized": true
+ },
+ {
+  "id": 103,
+  "text": "But it could get close to the man who makes them",
+  "visual": "Wide shot: paper path from China to a small Jensen figure, who is at a desk.",
+  "dramatized": true
+ },
+ {
+  "id": 104,
+  "text": "and who argues with Washington about who gets to buy them.",
+  "visual": "Split-screen: Jensen argues with navy official on left, Alice watches from right side.",
+  "dramatized": true
+ },
+ {
+  "id": 105,
+  "text": "That is a job for China's Ministry of State Security. The MSS.",
+  "visual": "Wide shot: grey building labeled 'MSS' with two flags, one FBI, one CIA merged.",
+  "dramatized": true
+ },
+ {
+  "id": 106,
+  "text": "Picture the FBI and the CIA in one building.",
+  "visual": "Split-screen: two paper buildings side by side, then one building with both labels.",
+  "dramatized": true
+ },
+ {
+  "id": 107,
+  "text": "It does not crack the safe.",
+  "visual": "Close-up: paper safe with lock, a hand trying to crack it, then pulling away.",
+  "dramatized": true
+ },
+ {
+  "id": 108,
+  "text": "It befriends the man with the key.",
+  "visual": "Close-up: paper hand shakes another hand holding a key, friendly smile on face.",
+  "dramatized": true
+ },
+ {
+  "id": 109,
+  "text": "Nobody outside Beijing has said when Alice Huang was recruited.",
+  "visual": "Close-up: paper file folder labeled 'ALICE HUANG' with 'RECRUITED' stamped in red.",
+  "dramatized": true
+ },
+ {
+  "id": 110,
+  "text": "But an American memo later wrote down her job: this man makes the chips, and Washington listens to him.",
+  "visual": "Close-up: paper memo on desk, text reads 'makes chips, Washington listens' with Alice's photo.",
+  "dramatized": true
+ },
+ {
+  "id": 111,
+  "text": "*\"What do I steal?\"",
+  "visual": "Close-up: Alice in dark blazer holds paper phone, question mark bubble above her.",
+  "dramatized": true
+ },
+ {
+  "id": 112,
+  "text": "*",
+  "visual": "Close-up: same phone, now with a paper 'NOTHING' note attached.",
+  "dramatized": true
+ },
+ {
+  "id": 113,
+  "text": "Nothing.",
+  "visual": "Close-up: empty paper shopping bag, a single red line crossing out a question mark.",
+  "dramatized": true
+ },
+ {
+  "id": 114,
+  "text": "You learn what he knows, and you help him see things our way.",
+  "visual": "Split-screen: Alice watches Jensen speak, then both look at a shared paper map of Washington.",
+  "dramatized": true
+ },
+ {
+  "id": 115,
+  "text": "*\"Why would he even talk to me?\"",
+  "visual": "Close-up: Alice's face in profile, question mark bubble above her head.",
+  "dramatized": true
+ },
+ {
+  "id": 116,
+  "text": "*",
+  "visual": "Close-up: same profile, question mark replaced by a paper customer card with a smile.",
+  "dramatized": true
+ },
+ {
+  "id": 117,
+  "text": "Because you will be his customer.",
+  "visual": "Wide shot: Alice shakes hands with Jensen, a paper customer badge on her blazer.",
+  "dramatized": true
+ },
+ {
+  "id": 118,
+  "text": "*\"And then?\"",
+  "visual": "Close-up: Alice's face, another question mark bubble, smaller this time.",
+  "dramatized": true
+ },
+ {
+  "id": 119,
+  "text": "*",
+  "visual": "Close-up: same face, question mark replaced by a paper handshake icon.",
+  "dramatized": true
+ },
+ {
+  "id": 120,
+  "text": "We make friends.",
+  "visual": "Wide shot: Alice and Jensen sit at paper table, coffee cups, both smiling warmly.",
+  "dramatized": true
+ },
+ {
+  "id": 121,
+  "text": "The key belonged to one man.",
+  "visual": "Close-up of a large brass paper key in a hand, single man silhouette behind.",
+  "dramatized": true
+ },
+ {
+  "id": 122,
+  "text": "And that man likes everybody.",
+  "visual": "Wide shot: the man center, arms wide, surrounded by smiling paper figures.",
+  "dramatized": true
+ },
+ {
+  "id": 123,
+  "text": "In 2023, a Chinese gaming and cloud company called Seven Road split off its business outside China. It moved to Singapore. It renamed itself Megaspeed.",
+  "visual": "Split-screen: left shows Seven Road logo splitting; right shows Singapore skyline with Megaspeed sign.",
+  "dramatized": false
+ },
+ {
+  "id": 124,
+  "text": "The managing director was Alice Huang.",
+  "visual": "Portrait close-up: Alice Huang in dark blazer, nameplate on desk.",
+  "dramatized": false
+ },
+ {
+  "id": 125,
+  "text": "*\"We make phone games.\"",
+  "visual": "Alice holds a paper smartphone showing colorful game icons, speech bubble: 'We make phone games.'",
+  "dramatized": true
+ },
+ {
+  "id": 126,
+  "text": "*",
+  "visual": "Large paper asterisk symbol floating alone on cream background.",
+  "dramatized": true
+ },
+ {
+  "id": 127,
+  "text": "Now we make supercomputers.",
+  "visual": "Alice gestures to a giant paper supercomputer tower, server racks stacked high.",
+  "dramatized": false
+ },
+ {
+  "id": 128,
+  "text": "*\"Since when?\"",
+  "visual": "Speech bubble with 'Since when?' and question mark, Alice looking puzzled.",
+  "dramatized": true
+ },
+ {
+  "id": 129,
+  "text": "*",
+  "visual": "Paper asterisk symbol again, slightly larger, centered on cream page.",
+  "dramatized": true
+ },
+ {
+  "id": 130,
+  "text": "Since Singapore. Address? Singapore. America trusts Singapore. Business? Cloud computing.",
+  "visual": "Top-down map of Southeast Asia; Singapore highlighted, arrow to America, cloud icon.",
+  "dramatized": false
+ },
+ {
+  "id": 131,
+  "text": "A cloud company needs mountains of chips. And nobody asks why.",
+  "visual": "Mountain of paper chip shapes piled high, tiny figures climbing with shovels.",
+  "dramatized": false
+ },
+ {
+  "id": 132,
+  "text": "And the chips go where?",
+  "visual": "Arrows pointing from chip mountain toward two destinations, question mark hovering above.",
+  "dramatized": false
+ },
+ {
+  "id": 133,
+  "text": "Data centers in Malaysia and Indonesia.",
+  "visual": "Map close-up: Malaysia and Indonesia marked with paper data center buildings.",
+  "dramatized": false
+ },
+ {
+  "id": 134,
+  "text": "Not one chip goes to China.",
+  "visual": "Map with red X over China, chips visibly rerouted away from border.",
+  "dramatized": false
+ },
+ {
+  "id": 135,
+  "text": "Then how does China use them? It rents them.",
+  "visual": "Split-screen: China side shows rental sign; chips on other side with clock.",
+  "dramatized": false
+ },
+ {
+  "id": 136,
+  "text": "Imagine a country not allowed to buy cars.",
+  "visual": "Paper car with red slash over it, border fence drawn behind.",
+  "dramatized": false
+ },
+ {
+  "id": 137,
+  "text": "So you buy the cars, park them just over the border, and rent out the keys by the hour.",
+  "visual": "Cars parked at border, keys hanging on hooks, hourly rate sign posted.",
+  "dramatized": false
+ },
+ {
+  "id": 138,
+  "text": "Chinese companies, Alibaba among them, rented time on the chips the same way.",
+  "visual": "Row of paper company logos including Alibaba, each renting a chip block.",
+  "dramatized": false
+ },
+ {
+  "id": 139,
+  "text": "*\"Can we buy your chips?\"",
+  "visual": "Speech bubble: 'Can we buy your chips?' Alice asking across table.",
+  "dramatized": true
+ },
+ {
+  "id": 140,
+  "text": "*",
+  "visual": "Paper asterisk symbol floating beside a small question mark.",
+  "dramatized": true
+ },
+ {
+  "id": 141,
+  "text": "No.",
+  "visual": "Large red paper stamp reading 'NO' slammed onto a document.",
+  "dramatized": false
+ },
+ {
+  "id": 142,
+  "text": "But you can rent them.",
+  "visual": "Same document stamped 'BUT YOU CAN RENT THEM' in green ink.",
+  "dramatized": false
+ },
+ {
+  "id": 143,
+  "text": "*\"By the hour?\"",
+  "visual": "Speech bubble: 'By the hour?' with paper clock icon beside.",
+  "dramatized": true
+ },
+ {
+  "id": 144,
+  "text": "*",
+  "visual": "Paper asterisk symbol, third appearance, slightly tilted on cream background.",
+  "dramatized": true
+ },
+ {
+  "id": 145,
+  "text": "By the warehouse.",
+  "visual": "Wide shot of a massive warehouse filled with chip racks, tiny figure at door.",
+  "dramatized": false
+ },
+ {
+  "id": 146,
+  "text": "At the end of 2023, everything Megaspeed owned came to about thirty-three million dollars.",
+  "visual": "Balance sheet paper with '$33,000,000' written, small office scene around.",
+  "dramatized": false
+ },
+ {
+  "id": 147,
+  "text": "A nice little company, and not one the boss of Nvidia had any reason to meet.",
+  "visual": "Jensen Huang at desk, tiny company photo tossed aside, uninterested expression.",
+  "dramatized": false
+ },
+ {
+  "id": 148,
+  "text": "So she went and found him.",
+  "visual": "Alice walking toward Jensen's office door, briefcase in hand.",
+  "dramatized": false
+ },
+ {
+  "id": 149,
+  "text": "Jensen Huang is not a hard man to find.",
+  "visual": "Jensen at a busy conference, spotlights, easy to spot in leather jacket.",
+  "dramatized": false
+ },
+ {
+  "id": 150,
+  "text": "The former Denny's dishwasher now runs a company worth roughly four and a half trillion dollars",
+  "visual": "Split-screen: left young Jensen in Denny's apron washing dishes; right Jensen with Nvidia logo.",
+  "dramatized": false
+ },
+ {
+  "id": 151,
+  "text": "and he still treats every customer like a regular.",
+  "visual": "Jensen warmly shakes a customer's hand at a counter, smiling, cream paper background with muted shapes.",
+  "dramatized": false
+ },
+ {
+  "id": 152,
+  "text": "As his spokesman later explained, meeting customers is simply part of a CEO's job.",
+  "visual": "A grey-suited spokesman stands at a podium, speech bubble explaining CEO duties, navy officials listening.",
+  "dramatized": false
+ },
+ {
+  "id": 153,
+  "text": "She was about to join those thousands. June 2024, Taipei.",
+  "visual": "Alice Huang in dark blazer stands in Taipei street, calendar page reading June 2024, city skyline behind.",
+  "dramatized": false
+ },
+ {
+  "id": 154,
+  "text": "The big chip show, Computex, has just wrapped, and Jensen heads out for whiskey with people from the AI world. Someone snaps photos.",
+  "visual": "Jensen raises a whiskey glass with AI-world figures at a bar, a camera flash captures the moment.",
+  "dramatized": false
+ },
+ {
+  "id": 155,
+  "text": "In them, right beside him, is Alice Huang.",
+  "visual": "A paper photo frame shows Jensen and Alice side by side, both smiling, black outlines.",
+  "dramatized": false
+ },
+ {
+  "id": 156,
+  "text": "The introduction, according to reports, went something like this:",
+  "visual": "Two flat figures face each other in a hallway, Jensen in leather jacket, Alice in blazer.",
+  "dramatized": false
+ },
+ {
+  "id": 157,
+  "text": "\"Have we met?",
+  "visual": "Close-up of Jensen's face, eyebrow raised, speech bubble reading 'Have we met?'",
+  "dramatized": true
+ },
+ {
+  "id": 158,
+  "text": "I don't think I've seen you before.\"",
+  "visual": "Jensen tilts his head, hand gesturing, bubble reading 'I don't think I've seen you before.'",
+  "dramatized": true
+ },
+ {
+  "id": 159,
+  "text": "\"Alice Huang.",
+  "visual": "Alice nods politely, name tag visible, speech bubble reading 'Alice Huang.'",
+  "dramatized": true
+ },
+ {
+  "id": 160,
+  "text": "I'm with Megaspeed.",
+  "visual": "Alice points to a paper company card reading Megaspeed, Singapore address printed below.",
+  "dramatized": true
+ },
+ {
+  "id": 161,
+  "text": "We're based in Singapore.\"",
+  "visual": "A flat paper map highlights Singapore with a red pin, Alice gesturing toward it.",
+  "dramatized": true
+ },
+ {
+  "id": 162,
+  "text": "\"Singapore!",
+  "visual": "Jensen's eyes light up, arms spread, bubble reading 'Singapore!' with an exclamation mark.",
+  "dramatized": true
+ },
+ {
+  "id": 163,
+  "text": "Wonderful city.",
+  "visual": "Jensen gestures approvingly, speech bubble reading 'Wonderful city.' with a small skyline behind.",
+  "dramatized": true
+ },
+ {
+  "id": 164,
+  "text": "So what are you building?\"",
+  "visual": "Jensen leans forward curiously, hands open, bubble reading 'So what are you building?'",
+  "dramatized": true
+ },
+ {
+  "id": 165,
+  "text": "\"A cloud company.",
+  "visual": "Alice points to a flat paper cloud shape above her, bubble reading 'A cloud company.'",
+  "dramatized": true
+ },
+ {
+  "id": 166,
+  "text": "Something big.\"",
+  "visual": "Alice spreads her arms wide, a large paper cloud towering behind her, bubble reading 'Something big.'",
+  "dramatized": true
+ },
+ {
+  "id": 167,
+  "text": "\"Well, then \u2014 welcome to the table.\"",
+  "visual": "Jensen gestures to a round paper table with chairs, bubble reading 'Well, then \u2014 welcome to the table.'",
+  "dramatized": true
+ },
+ {
+  "id": 168,
+  "text": "Nobody looks at those photos twice. Later, someone will.",
+  "visual": "A stack of photos sits on a desk, a hand later picks one up, magnifying glass nearby.",
+  "dramatized": false
+ },
+ {
+  "id": 169,
+  "text": "That same month, at Megaspeed's Malaysian arm, the paperwork begins.",
+  "visual": "A paper desk in Malaysia is covered with documents, stamps, and folders, office setting.",
+  "dramatized": true
+ },
+ {
+  "id": 170,
+  "text": "The company needed a loan \u2014 and the lender wanted collateral.",
+  "visual": "A bank building with columns stands beside loan papers, a collateral clause highlighted in thick outline.",
+  "dramatized": true
+ },
+ {
+  "id": 171,
+  "text": "\"What do we put up?\"",
+  "visual": "Two figures at a table, one asks with open palms, bubble reading 'What do we put up?'",
+  "dramatized": true
+ },
+ {
+  "id": 172,
+  "text": "\"Everything.\"",
+  "visual": "One figure sweeps an arm across the whole room, bubble reading 'Everything.' with bold letters.",
+  "dramatized": true
+ },
+ {
+  "id": 173,
+  "text": "\"The whole Malaysian business?\"",
+  "visual": "A map of Malaysia on the wall, a finger points at it, bubble reading 'The whole Malaysian business?'",
+  "dramatized": true
+ },
+ {
+  "id": 174,
+  "text": "\"The whole business.",
+  "visual": "A firm nod from the second figure, arms crossed, bubble reading 'The whole business.'",
+  "dramatized": true
+ },
+ {
+  "id": 175,
+  "text": "Every last desk.\"",
+  "visual": "A wide shot of an open office, desks in rows, one hand gestures, bubble reading 'Every last desk.'",
+  "dramatized": true
+ },
+ {
+  "id": 176,
+  "text": "\"And who's the lender?\"",
+  "visual": "Two figures lean in across a table, one asks, bubble reading 'And who's the lender?'",
+  "dramatized": true
+ },
+ {
+  "id": 177,
+  "text": "\"Owned by Alibaba.\"",
+  "visual": "A paper business card slides across the desk, reading 'Owned by Alibaba.' with a logo.",
+  "dramatized": true
+ },
+ {
+  "id": 178,
+  "text": "Then the buying began.",
+  "visual": "Paper shopping carts roll forward, purchase orders stack up, buying begins in muted tones.",
+  "dramatized": true
+ },
+ {
+  "id": 179,
+  "text": "A Singapore company wanted servers. Lots of them.",
+  "visual": "Tall stacks of paper servers fill a warehouse, a Singapore flag pin on a map nearby.",
+  "dramatized": true
+ },
+ {
+  "id": 180,
+  "text": "\"How many?\"",
+  "visual": "A close-up of a face with a question mark above, empty speech bubble reading 'How many?'",
+  "dramatized": true
+ },
+ {
+  "id": 181,
+  "text": "\"Yes.\"",
+  "visual": "Alice nods, a flat paper smile, in her office with a phone.",
+  "dramatized": true
+ },
+ {
+  "id": 182,
+  "text": "\"Shipment one hundred.",
+  "visual": "A cardboard crate with a label reading 'Shipment 100' on a dock.",
+  "dramatized": true
+ },
+ {
+  "id": 183,
+  "text": "Shipment one hundred and fifty.",
+  "visual": "Another crate, label 'Shipment 150', stacked beside the first.",
+  "dramatized": true
+ },
+ {
+  "id": 184,
+  "text": "Shipment two hundred.\"",
+  "visual": "A third crate, label 'Shipment 200', towering over the others.",
+  "dramatized": true
+ },
+ {
+  "id": 185,
+  "text": "\"What's in them?\"",
+  "visual": "An agent in grey suit points at crates, question mark above head.",
+  "dramatized": true
+ },
+ {
+  "id": 186,
+  "text": "\"Nvidia's best.\"",
+  "visual": "Jensen holds a green chip, leather jacket, proud smile, close-up.",
+  "dramatized": true
+ },
+ {
+  "id": 187,
+  "text": "Nearly two billion dollars' worth",
+  "visual": "Stacks of paper money in a vault, wide shot, muted green and gold.",
+  "dramatized": true
+ },
+ {
+  "id": 188,
+  "text": "at thirty thousand dollars a chip, roughly sixty thousand chips, a parking lot of sixty thousand new cars in a single year.",
+  "visual": "Split-screen: chips on one side, parking lot of cars on the other.",
+  "dramatized": true
+ },
+ {
+  "id": 189,
+  "text": "At the end of 2023, Megaspeed had thirty-three million dollars.",
+  "visual": "A balance sheet paper showing $33,000,000, with a red underline.",
+  "dramatized": true
+ },
+ {
+  "id": 190,
+  "text": "By the end of 2024, three billion \u2014 two point nine billion of it in refundable deposits.",
+  "visual": "A financial document showing $3,000,000,000, with a deposit note.",
+  "dramatized": true
+ },
+ {
+  "id": 191,
+  "text": "About ninety times bigger in one year.",
+  "visual": "A bar chart with a tiny bar for 2023 and a huge one for 2024.",
+  "dramatized": true
+ },
+ {
+  "id": 192,
+  "text": "If a lemonade stand went from thirty-three dollars to three thousand dollars in a year, its parents would have questions.",
+  "visual": "A lemonade stand with a sign '33\u00a2', parents frowning beside it.",
+  "dramatized": true
+ },
+ {
+  "id": 193,
+  "text": "Then, late in 2024, an official from America's Commerce Department walks into one of the Malaysian data centers",
+  "visual": "A navy-suited official walks into a building labeled 'Data Center'.",
+  "dramatized": true
+ },
+ {
+  "id": 194,
+  "text": "supposed to be full of humming AI servers.",
+  "visual": "Inside, empty server racks, dust motes, no humming machines.",
+  "dramatized": true
+ },
+ {
+  "id": 195,
+  "text": "The exchange went something like this:",
+  "visual": "Split-screen: official on left, Alice on right, facing each other.",
+  "dramatized": true
+ },
+ {
+  "id": 196,
+  "text": "\"Where's the data center?\"",
+  "visual": "Official looks around, hands out, puzzled expression, asks question.",
+  "dramatized": true
+ },
+ {
+  "id": 197,
+  "text": "\"You're standing in it.\"",
+  "visual": "Alice gestures to the room, flat smile, 'You're standing in it.'",
+  "dramatized": true
+ },
+ {
+  "id": 198,
+  "text": "\"These are boxes.\"",
+  "visual": "Official points at plain cardboard boxes, skeptical look.",
+  "dramatized": true
+ },
+ {
+  "id": 199,
+  "text": "\"Very advanced boxes.\"",
+  "visual": "Alice taps a box, nodding, 'Very advanced boxes.'",
+  "dramatized": true
+ },
+ {
+  "id": 200,
+  "text": "\"I'm opening an investigation.\"",
+  "visual": "Official stamps a paper with 'INVESTIGATION' in red ink.",
+  "dramatized": true
+ },
+ {
+  "id": 201,
+  "text": "The inspector wrote it all down.",
+  "visual": "Close-up of a hand writing notes on a notepad, pen moving.",
+  "dramatized": true
+ },
+ {
+  "id": 202,
+  "text": "And nothing happened \u2014 on paper, nothing looked wrong: every sale went to Singapore or Malaysia, not China.",
+  "visual": "A world map with arrows from US to Singapore and Malaysia, not China.",
+  "dramatized": true
+ },
+ {
+  "id": 203,
+  "text": "When Nvidia sent people to check her sites, every chip was exactly where it should be.",
+  "visual": "A checklist with ticks, chips neatly arranged on shelves in rows.",
+  "dramatized": true
+ },
+ {
+  "id": 204,
+  "text": "Jensen later said they had \"counted every one.\"",
+  "visual": "Jensen in a speech bubble saying 'counted every one', close-up.",
+  "dramatized": true
+ },
+ {
+  "id": 205,
+  "text": "That was the whole trick: the chips stayed put, and China rented them over the internet.",
+  "visual": "A diagram: chips in Malaysia, internet lines crossing to China.",
+  "dramatized": true
+ },
+ {
+  "id": 206,
+  "text": "What almost nobody knew was that American spies were already listening to her",
+  "visual": "A spy figure with headphones, listening to a phone line.",
+  "dramatized": true
+ },
+ {
+  "id": 207,
+  "text": "and when a foreign target talks to an American, the reports hide the name behind the words \"an American citizen.\"",
+  "visual": "A report document with the phrase 'an American citizen' covering a name.",
+  "dramatized": true
+ },
+ {
+  "id": 208,
+  "text": "The unmasking went like this:",
+  "visual": "Split-screen: two agents at a desk, papers between them.",
+  "dramatized": true
+ },
+ {
+  "id": 209,
+  "text": "\"She's talking to an American citizen.\"",
+  "visual": "Agent points at a report, says 'She's talking to an American citizen.'",
+  "dramatized": true
+ },
+ {
+  "id": 210,
+  "text": "\"Then request the name.\"",
+  "visual": "Another agent leans forward, says 'Then request the name.'",
+  "dramatized": true
+ },
+ {
+  "id": 211,
+  "text": "\"It's Jensen Huang.\"",
+  "visual": "A name card reveals 'Jensen Huang' in bold letters.",
+  "dramatized": true
+ },
+ {
+  "id": 212,
+  "text": "\"Does he know who she is?\"",
+  "visual": "Agent asks with a raised eyebrow, 'Does he know who she is?'",
+  "dramatized": true
+ },
+ {
+  "id": 213,
+  "text": "\"Our read: no.\"",
+  "visual": "Agent shakes head, says 'Our read: no.'",
+  "dramatized": true
+ },
+ {
+  "id": 214,
+  "text": "\"How far back does it go?\"",
+  "visual": "Agent points at a timeline, asks 'How far back does it go?'",
+  "dramatized": true
+ },
+ {
+  "id": 215,
+  "text": "\"June 2024.",
+  "visual": "A calendar page showing June 2024, with a red circle on a date.",
+  "dramatized": true
+ },
+ {
+  "id": 216,
+  "text": "A whiskey bar in Taipei.\"",
+  "visual": "A whiskey bar in Taipei, bottles and glasses, neon sign.",
+  "dramatized": true
+ },
+ {
+  "id": 217,
+  "text": "\"Then we watch.\"",
+  "visual": "A pair of binoculars or a surveillance camera, focused on a window.",
+  "dramatized": true
+ },
+ {
+  "id": 218,
+  "text": "So where did all those servers come from?",
+  "visual": "A question mark over a map, with server icons scattered around.",
+  "dramatized": false
+ },
+ {
+  "id": 219,
+  "text": "Mostly from Aivres, the American arm of Inspur, a Chinese server giant partly owned by the Chinese state and on America's blacklist.",
+  "visual": "A diagram: Inspur (China) connected to Aivres (US), with a blacklist note.",
+  "dramatized": false
+ },
+ {
+  "id": 220,
+  "text": "*\"Inspur \u2014 you're on the list.\"",
+  "visual": "A blacklist document with 'Inspur' crossed out in red.",
+  "dramatized": true
+ },
+ {
+  "id": 221,
+  "text": "*",
+  "visual": "A flat paper star cutout, centered on the cream background.",
+  "dramatized": true
+ },
+ {
+  "id": 222,
+  "text": "*\"I'm Aivres, the American son.\"",
+  "visual": "A figure in a grey suit, labeled 'Aivres', raises a hand.",
+  "dramatized": true
+ },
+ {
+  "id": 223,
+  "text": "*",
+  "visual": "Another paper star cutout, slightly smaller, on the left.",
+  "dramatized": true
+ },
+ {
+  "id": 224,
+  "text": "*\"Aivres, not on here.\"",
+  "visual": "The same figure points at the blacklist, not finding 'Aivres'.",
+  "dramatized": true
+ },
+ {
+  "id": 225,
+  "text": "*",
+  "visual": "A paper star cutout, now on the right side.",
+  "dramatized": true
+ },
+ {
+  "id": 226,
+  "text": "*\"Thanks.\"",
+  "visual": "The figure nods, says 'Thanks', with a small smile.",
+  "dramatized": true
+ },
+ {
+  "id": 227,
+  "text": "*",
+  "visual": "A final paper star cutout, centered again, closing the scene.",
+  "dramatized": true
+ },
+ {
+  "id": 228,
+  "text": "From December 2024 to January 2026, four point six billion dollars of equipment came in, four billion of it from Aivres.",
+  "visual": "A timeline from Dec 2024 to Jan 2026, with money stacks and arrows.",
+  "dramatized": false
+ },
+ {
+  "id": 229,
+  "text": "Malaysia was the older cousin who buys the beer but never hands it over",
+  "visual": "Two cousins: one buys a beer, the other holds it, not handing over.",
+  "dramatized": false
+ },
+ {
+  "id": 230,
+  "text": "he lets you drink it at his place.",
+  "visual": "The same cousins, drinking together at a table, at the buyer's house.",
+  "dramatized": false
+ },
+ {
+  "id": 231,
+  "text": "Trade records later counted at least four point eight billion dollars of AI gear with Nvidia inside",
+  "visual": "A stack of trade documents with numbers adding up to $4.8B.",
+  "dramatized": false
+ },
+ {
+  "id": 232,
+  "text": "all going to her company's Malaysian sister firm.",
+  "visual": "An arrow from a US company to a Malaysian sister firm, labeled.",
+  "dramatized": false
+ },
+ {
+  "id": 233,
+  "text": "Real smugglers hid Nvidia chips next to live lobsters",
+  "visual": "A crate with live lobsters on top, chips hidden underneath.",
+  "dramatized": false
+ },
+ {
+  "id": 234,
+  "text": "America's big December 2025 smuggling bust was worth a hundred and sixty million dollars \u2014 about three percent of Megaspeed's haul. Megaspeed didn't need lobsters.",
+  "visual": "A newspaper headline about a bust, with a comparison to Megaspeed.",
+  "dramatized": false
+ },
+ {
+  "id": 235,
+  "text": "It had invoices.",
+  "visual": "A neat stack of invoices on a desk, paper clips holding them.",
+  "dramatized": false
+ },
+ {
+  "id": 236,
+  "text": "*\"What did this cost you?\"",
+  "visual": "An official asks, leaning forward, 'What did this cost you?'",
+  "dramatized": true
+ },
+ {
+  "id": 237,
+  "text": "*",
+  "visual": "A paper star cutout, with a small pause in the scene.",
+  "dramatized": true
+ },
+ {
+  "id": 238,
+  "text": "*\"Some dinners.",
+  "visual": "A dinner table with plates and glasses, two people seated.",
+  "dramatized": true
+ },
+ {
+  "id": 239,
+  "text": "Some whiskey.\"",
+  "visual": "A whiskey glass with amber liquid, on a wooden bar counter.",
+  "dramatized": true
+ },
+ {
+  "id": 240,
+  "text": "*",
+  "visual": "A paper star cutout, closing the scene, with a subtle shadow.",
+  "dramatized": true
+ },
+ {
+  "id": 241,
+  "text": "*\"And what did you get?\"",
+  "visual": "Close-up of interrogator's face leaning forward, pencil poised, asking across wooden table.",
+  "dramatized": true
+ },
+ {
+  "id": 242,
+  "text": "*",
+  "visual": "Beat: empty cream paper frame, single paper coffee cup on table, silence.",
+  "dramatized": true
+ },
+ {
+  "id": 243,
+  "text": "*\"Four point eight billion dollars of AI gear \u2014 and a seat next to the man who argues with Washington.\"",
+  "visual": "Wide shot: stacks of paper money beside a chair next to Jensen Huang in leather jacket.",
+  "dramatized": true
+ },
+ {
+  "id": 244,
+  "text": "*",
+  "visual": "Beat: interrogator's hand tapping table impatiently, paper notepad with question mark.",
+  "dramatized": true
+ },
+ {
+  "id": 245,
+  "text": "*\"Did he ever slip you anything under the table?\"",
+  "visual": "Top-down view of hands under table edge, one hand sliding toward another.",
+  "dramatized": true
+ },
+ {
+  "id": 246,
+  "text": "*",
+  "visual": "Beat: Alice Huang's hands folded on table, dark blazer sleeves visible.",
+  "dramatized": true
+ },
+ {
+  "id": 247,
+  "text": "*\"Not once.",
+  "visual": "Close-up of Alice Huang shaking head, lips forming 'not once,' serious expression.",
+  "dramatized": true
+ },
+ {
+  "id": 248,
+  "text": "Why pass chips under the table when you can rent the whole warehouse?",
+  "visual": "Wide warehouse interior, cardboard boxes stacked high, paper chips spilling from open crates.",
+  "dramatized": true
+ },
+ {
+  "id": 249,
+  "text": "We make friends.\"",
+  "visual": "Two paper hands clasped in handshake, Jensen and Alice figure side by side.",
+  "dramatized": true
+ },
+ {
+  "id": 250,
+  "text": "*",
+  "visual": "Beat: paper clock on wall ticking, cream room empty except table.",
+  "dramatized": true
+ },
+ {
+  "id": 251,
+  "text": "So what was all of this really for?",
+  "visual": "Wide shot of interrogation room, Alice sitting small across from interrogator, papers scattered.",
+  "dramatized": false
+ },
+ {
+  "id": 252,
+  "text": "The seat mattered more than the chips.",
+  "visual": "Close-up of empty chair, paper chips scattered at its base, spotlight on seat.",
+  "dramatized": false
+ },
+ {
+  "id": 253,
+  "text": "Not for blueprints\u2014Nvidia says customers get \"zero information relevant to national security.\"",
+  "visual": "Paper document stamped 'ZERO INFORMATION' with red ink, blueprints crossed out behind it.",
+  "dramatized": false
+ },
+ {
+  "id": 254,
+  "text": "The prize was the man, because Washington could not make up its mind about what China could buy.",
+  "visual": "Split-screen: navy-suited officials arguing left, Jensen Huang figure right, chair between them.",
+  "dramatized": false
+ },
+ {
+  "id": 255,
+  "text": "The flip-flop went like this:",
+  "visual": "Split-screen of two paper signs, one reading BLOCKED, other reading APPROVED, arrows flipping.",
+  "dramatized": false
+ },
+ {
+  "id": 256,
+  "text": "\"Your China chip\u2014blocked.\"",
+  "visual": "Large red paper stamp 'BLOCKED' slamming down on a computer chip illustration.",
+  "dramatized": true
+ },
+ {
+  "id": 257,
+  "text": "\"So we can't sell it.\"",
+  "visual": "Close-up of Jensen Huang's face, shoulders slumped, palms up in defeat.",
+  "dramatized": true
+ },
+ {
+  "id": 258,
+  "text": "\"You can.",
+  "visual": "Navy-suited Washington official pointing finger, green 'YOU CAN' paper sign beside him.",
+  "dramatized": true
+ },
+ {
+  "id": 259,
+  "text": "We take fifteen percent.\"",
+  "visual": "Paper document with large '15%' written in bold black marker, official's hand holding pen.",
+  "dramatized": true
+ },
+ {
+  "id": 260,
+  "text": "\"So we can sell it.\"",
+  "visual": "Jensen Huang's face brightening, arms slightly raised, paper chip held up triumphantly.",
+  "dramatized": true
+ },
+ {
+  "id": 261,
+  "text": "\"And the stronger one too.",
+  "visual": "Larger computer chip on paper pedestal, glowing outline, arrow pointing upward.",
+  "dramatized": true
+ },
+ {
+  "id": 262,
+  "text": "We take twenty-five percent.\"",
+  "visual": "Paper document with '25%' in even larger bold numbers, official nodding.",
+  "dramatized": true
+ },
+ {
+  "id": 263,
+  "text": "\"I'm going to need a bigger whiteboard.\"",
+  "visual": "Whiteboard covered in crossed-out percentages and arrows, Jensen reaching for more markers.",
+  "dramatized": true
+ },
+ {
+  "id": 264,
+  "text": "Blocked, then fifteen percent, then twenty-five \u2014 Washington changes its mind every few months.",
+  "visual": "Paper calendar with months flipping, percentages changing: BLOCKED, 15%, 25%, arrows zigzagging.",
+  "dramatized": false
+ },
+ {
+  "id": 265,
+  "text": "And who does Washington keep hearing from? Him.",
+  "visual": "Navy-suited officials huddled around a paper telephone, Jensen's face on receiver.",
+  "dramatized": false
+ },
+ {
+  "id": 266,
+  "text": "That first call alone cost Nvidia four and a half billion dollars in chips it suddenly could not sell",
+  "visual": "Mountain of paper chips with giant price tag reading $4.5B, red X over pile.",
+  "dramatized": false
+ },
+ {
+  "id": 267,
+  "text": "about thirteen dollars from every person in America.",
+  "visual": "Paper map of America, dollar bills falling on every state, tiny figure per person.",
+  "dramatized": false
+ },
+ {
+  "id": 268,
+  "text": "Through it all, Jensen made the same argument, out loud, on every stage: let American chips compete, everywhere.",
+  "visual": "Wide shot of Jensen on paper stage, microphone in hand, spotlight, audience silhouettes.",
+  "dramatized": false
+ },
+ {
+  "id": 269,
+  "text": "\"So you want to sell to China?\"",
+  "visual": "Close-up of reporter figure holding paper microphone, leaning toward Jensen expectantly.",
+  "dramatized": true
+ },
+ {
+  "id": 270,
+  "text": "\"I want the whole world building on American chips.\"",
+  "visual": "Paper globe with computer chips placed on every continent, Jensen's arm sweeping wide.",
+  "dramatized": true
+ },
+ {
+  "id": 271,
+  "text": "In Taipei, in May 2025, he put it bluntly: all in all, the export control was a failure.",
+  "visual": "Taipei skyline paper cutout, Jensen at podium, speech bubble: 'export control was a failure.'",
+  "dramatized": false
+ },
+ {
+  "id": 272,
+  "text": "A week later, to his investors: the fifty billion dollar China market is effectively closed to U.S. industry.",
+  "visual": "Boardroom of paper investors in suits, Jensen pointing at chart showing $50B market crossed out.",
+  "dramatized": false
+ },
+ {
+  "id": 273,
+  "text": "That autumn in London, he warned China was going to win the AI race, with cheaper power and fewer rules",
+  "visual": "London skyline with Big Ben paper cutout, Jensen warning, finger raised, China flag behind.",
+  "dramatized": false
+ },
+ {
+  "id": 274,
+  "text": "and that America must win by racing ahead and winning developers worldwide.",
+  "visual": "Paper race track, American flag runner ahead, developers figures running behind, finish line.",
+  "dramatized": false
+ },
+ {
+  "id": 275,
+  "text": "Now look at it from Beijing: one chip is worth about thirty thousand dollars",
+  "visual": "Close-up of single chip with paper price tag reading $30,000, Beijing skyline background.",
+  "dramatized": false
+ },
+ {
+  "id": 276,
+  "text": "but one conversation with the White House can open a fifty-billion-dollar market, or close it.",
+  "visual": "White House paper cutout, door opening to reveal $50B market, closing to hide it.",
+  "dramatized": false
+ },
+ {
+  "id": 277,
+  "text": "\"What is he telling Washington?\"",
+  "visual": "Interrogator leaning forward, hands flat on table, asking with raised eyebrows.",
+  "dramatized": true
+ },
+ {
+  "id": 278,
+  "text": "\"Let American chips compete, everywhere.\"",
+  "visual": "Jensen Huang speaking, speech bubble: 'Let American chips compete, everywhere.'",
+  "dramatized": true
+ },
+ {
+  "id": 279,
+  "text": "\"Why do we need you?\"",
+  "visual": "Interrogator shrugging, palms up, confused expression, paper question marks floating.",
+  "dramatized": true
+ },
+ {
+  "id": 280,
+  "text": "\"Because I hear it first.\"",
+  "visual": "Close-up of large paper ear, sound waves entering, Jensen's face beside it.",
+  "dramatized": true
+ },
+ {
+  "id": 281,
+  "text": "That is the job the memo would later describe: learn what he knows, and sit beside the man Washington listens to.",
+  "visual": "Paper memo document with typed text, Jensen and Alice sitting beside each other, Washington building behind.",
+  "dramatized": false
+ },
+ {
+  "id": 282,
+  "text": "In December 2025, Washington let approved Chinese buyers have the stronger chip.",
+  "visual": "Paper hand passing larger chip to Chinese buyer figure, approval stamp visible, December calendar.",
+  "dramatized": false
+ },
+ {
+  "id": 283,
+  "text": "That same week, prosecutors announced the big smuggling bust Megaspeed made look small.",
+  "visual": "Prosecutors at podium, newspaper headline 'SMUGGLING BUST' behind them, courtroom setting.",
+  "dramatized": false
+ },
+ {
+  "id": 284,
+  "text": "\"You're under arrest for sending these to China.\"",
+  "visual": "Agent in grey suit grabbing Alice Huang's arm, handcuffs, chips on table between them.",
+  "dramatized": true
+ },
+ {
+  "id": 285,
+  "text": "\"Approved.\"",
+  "visual": "Close-up of paper document with green 'APPROVED' stamp, official's hand holding it.",
+  "dramatized": true
+ },
+ {
+  "id": 286,
+  "text": "\"What did you just approve?\"",
+  "visual": "Close-up of official's confused face, eyebrows raised, paper document tilted in hand.",
+  "dramatized": true
+ },
+ {
+  "id": 287,
+  "text": "\"Sending these to China.\"",
+  "visual": "Paper chips flying across map from America to China, arrow path drawn in black.",
+  "dramatized": true
+ },
+ {
+  "id": 288,
+  "text": "New Matrix, Beijing. Approved.",
+  "visual": "Beijing building with sign reading 'New Matrix,' approval stamp on door, chips inside.",
+  "dramatized": false
+ },
+ {
+  "id": 289,
+  "text": "The New York Times found New Matrix",
+  "visual": "Paper newspaper with masthead 'The New York Times,' headline about New Matrix, magnifying glass.",
+  "dramatized": false
+ },
+ {
+  "id": 290,
+  "text": "a seventeen-month-old firm Washington had cleared to handle those chips",
+  "visual": "Small paper building with '17 months' banner, Washington approval stamp on front door.",
+  "dramatized": false
+ },
+ {
+  "id": 291,
+  "text": "had an office that was \"a hollow gray shell with wires dangling from the ceiling.\"",
+  "visual": "Interior of hollow gray office, dangling paper wires from ceiling, empty desks, dust.",
+  "dramatized": false
+ },
+ {
+  "id": 292,
+  "text": "Back in the middle of 2025, Megaspeed went quiet, walking away from an order worth three point two billion dollars.",
+  "visual": "Megaspeed office sign going dark, paper figure walking away from $3.2B order form.",
+  "dramatized": false
+ },
+ {
+  "id": 293,
+  "text": "In October 2025, Senator Tom Cotton asked Commerce to investigate Megaspeed",
+  "visual": "Senator Tom Cotton in navy suit at podium, pointing at Megaspeed logo, Commerce building behind.",
+  "dramatized": false
+ },
+ {
+  "id": 294,
+  "text": "the company it came from, he said, was a Chinese government-owned cloud company.",
+  "visual": "Paper cloud icon with Chinese flag colors, label reading 'government-owned,' senator pointing at it.",
+  "dramatized": false
+ },
+ {
+  "id": 295,
+  "text": "The New York Times found the two billion dollars of chips.",
+  "visual": "Newspaper front page, headline about $2B in chips found, paper chips spilling from page.",
+  "dramatized": false
+ },
+ {
+  "id": 296,
+  "text": "Nvidia said Megaspeed had \"no China shareholders.\"",
+  "visual": "Nvidia logo on paper, statement bubble reading 'no China shareholders,' document with crossed-out names.",
+  "dramatized": false
+ },
+ {
+  "id": 297,
+  "text": "In February 2026, her data-center landlord",
+  "visual": "Paper landlord figure in suit holding keys, data-center building behind, February 2026 calendar.",
+  "dramatized": false
+ },
+ {
+  "id": 298,
+  "text": "a Bain Capital business, gave all the power it had set aside for Megaspeed to someone else",
+  "visual": "Split-screen: Bain Capital logo handing power plug to another company, Megaspeed left empty.",
+  "dramatized": false
+ },
+ {
+  "id": 299,
+  "text": "and the Commerce case moved to the Justice Department.",
+  "visual": "Paper documents moving from Commerce building to Justice Department building, arrow between them.",
+  "dramatized": false
+ },
+ {
+  "id": 300,
+  "text": "By then, the people listening to her phone had watched her for about a year, photographing the dinners in Singapore.",
+  "visual": "Surveillance photos pinned to corkboard: Alice at Singapore dinners, phone wiretap lines, camera lens.",
+  "dramatized": false
+ },
+ {
+  "id": 301,
+  "text": "In the spring of 2026, America wrote it down, in a memo overseen by Secretary of State Marco Rubio",
+  "visual": "Wide shot of a cream-paper State Department office; navy-suited officials pass a memo stamped SECRET.",
+  "dramatized": false
+ },
+ {
+  "id": 302,
+  "text": "recruited by China's Ministry of State Security to gather information on Jensen Huang and shape his lobbying for chip sales to China.",
+  "visual": "Close-up of Alice in dark blazer whispering into a phone; a red Chinese flag pin sits on her desk.",
+  "dramatized": false
+ },
+ {
+  "id": 303,
+  "text": "\"Who else sees this?\"",
+  "visual": "Close-up of Marco Rubio's face, eyebrows raised, holding the memo in a dim briefing room.",
+  "dramatized": true
+ },
+ {
+  "id": 304,
+  "text": "\"Just this table.\"",
+  "visual": "Top-down view of a small oval table; four navy-suited officials and one memo in the center.",
+  "dramatized": true
+ },
+ {
+  "id": 305,
+  "text": "The memo went round that small group before President Trump's trip to Beijing in May",
+  "visual": "Paper memo slides between hands around a small table; a tiny paper Air Force One flies above.",
+  "dramatized": false
+ },
+ {
+  "id": 306,
+  "text": "according to The New York Times, the President had been briefed, and did not act.",
+  "visual": "Split-screen: left, Trump reading the memo; right, a newspaper front page with headline 'President Briefed, Did Not Act'.",
+  "dramatized": false
+ },
+ {
+  "id": 307,
+  "text": "Jensen had been left off the list for that plane \u2014 until Trump called him aboard Air Force One in Alaska.",
+  "visual": "Inside a paper Air Force One cabin; Jensen in black leather jacket holds a phone, surprised, mid-flight over Alaska.",
+  "dramatized": false
+ },
+ {
+  "id": 308,
+  "text": "On the twenty-ninth of October, 2026, The New York Times broke the story",
+  "visual": "A paper New York Times front page dated October 29, 2026, headline in thick black type about Alice Huang.",
+  "dramatized": false
+ },
+ {
+  "id": 309,
+  "text": "Alice Huang had been passing information to Beijing, and American intelligence knew it.",
+  "visual": "Split-screen: Alice handing a folder to a grey-suited agent; across, two intelligence officers watch from behind one-way glass.",
+  "dramatized": false
+ },
+ {
+  "id": 310,
+  "text": "Nvidia's stock fell about three percent.",
+  "visual": "A paper stock chart with a red line dropping three percent; a small NVIDIA logo tumbles down the slope.",
+  "dramatized": false
+ },
+ {
+  "id": 311,
+  "text": "Jensen told Bloomberg her contacts were about Megaspeed",
+  "visual": "Jensen in black leather jacket at a desk, speaking into a paper Bloomberg microphone; notes labeled MEGASPEED scattered.",
+  "dramatized": false
+ },
+ {
+  "id": 312,
+  "text": "all completely normal and not unusual \u2014 and that she no longer worked there.",
+  "visual": "Jensen shrugs with open palms; beside him a paper document with her name crossed out and 'no longer employed'.",
+  "dramatized": false
+ },
+ {
+  "id": 313,
+  "text": "Beijing called it nothing more than an attempt to smear China.",
+  "visual": "A Beijing official in navy suit at a podium, waving a paper; a red flag with yellow stars behind him.",
+  "dramatized": false
+ },
+ {
+  "id": 314,
+  "text": "Three congressmen asked Jensen in for a closed-door briefing on the eighteenth of November, warning of significant national security concerns.",
+  "visual": "Wide shot of a closed heavy wooden door labeled 'Closed-Door Briefing'; three navy-suited congressmen stand outside.",
+  "dramatized": false
+ },
+ {
+  "id": 315,
+  "text": "On the sixth of November, the memo itself leaked.",
+  "visual": "A paper memo flies out of a photocopier, copies scattering across a cream floor like leaves.",
+  "dramatized": false
+ },
+ {
+  "id": 316,
+  "text": "\"The spy memo's out.\"",
+  "visual": "Two grey-suited agents at a desk; one holds up a leaked memo, eyes wide, saying 'The spy memo's out.'",
+  "dramatized": true
+ },
+ {
+  "id": 317,
+  "text": "\"I know.\"",
+  "visual": "Close-up of Jensen's calm face in his black leather jacket, replying 'I know.'",
+  "dramatized": true
+ },
+ {
+  "id": 318,
+  "text": "\"How bad is it?\"",
+  "visual": "The agent leans forward, hands flat on the desk, asking 'How bad is it?'",
+  "dramatized": true
+ },
+ {
+  "id": 319,
+  "text": "\"We're up two point seven eight percent.\"",
+  "visual": "Jensen points at a paper stock ticker showing +2.78%; green arrow rising across the cream background.",
+  "dramatized": true
+ },
+ {
+  "id": 320,
+  "text": "\"Up?\"",
+  "visual": "Close-up of the agent's puzzled face, one eyebrow raised, mouthing 'Up?'",
+  "dramatized": true
+ },
+ {
+  "id": 321,
+  "text": "\"Today's news will not slow NVIDIA.\"",
+  "visual": "Jensen stands tall in his leather jacket, arms crossed, a paper NVIDIA logo glowing behind him.",
+  "dramatized": true
+ },
+ {
+  "id": 322,
+  "text": "But here is the part that still has no answer: why did nobody tell Jensen?",
+  "visual": "A large paper question mark hovers over an empty chair at a long table; all other seats filled.",
+  "dramatized": false
+ },
+ {
+  "id": 323,
+  "text": "When the government finds a spy close to an American, it can give them a defensive briefing.",
+  "visual": "A paper FBI badge on a table; an agent in grey suit hands a folder to a civilian in a bright office.",
+  "dramatized": false
+ },
+ {
+  "id": 324,
+  "text": "In 2015, the FBI gave one to a congressman in California",
+  "visual": "A paper calendar page reads 2015; an FBI agent in grey suit sits across from a congressman in a California office.",
+  "dramatized": false
+ },
+ {
+  "id": 325,
+  "text": "your fundraiser works for Chinese intelligence \u2014 and he cut her off.",
+  "visual": "The congressman holds a phone to his ear, face dark; a paper name card reading 'Fundraiser' is torn in half.",
+  "dramatized": false
+ },
+ {
+  "id": 326,
+  "text": "Jensen Huang never got that visit.",
+  "visual": "An empty doorway, light spilling in; no one arrives. Jensen sits alone at his desk, untouched.",
+  "dramatized": false
+ },
+ {
+  "id": 327,
+  "text": "The people who knew unmasked his name, photographed his dinners, wrote the memo and briefed the President",
+  "visual": "Three-panel montage: a name unmasked, a dinner photographed, a memo typed; all in muted paper tones.",
+  "dramatized": false
+ },
+ {
+  "id": 328,
+  "text": "and nobody told the man at the table.",
+  "visual": "Jensen sits alone at a dining table, one empty chair beside him; shadows of officials watch from the doorway.",
+  "dramatized": false
+ },
+ {
+  "id": 329,
+  "text": "And the memo says the friendship became more than a friendship",
+  "visual": "Two paper chairs drawn close together at a candlelit table; a memo lies between them with a red heart drawn.",
+  "dramatized": false
+ },
+ {
+  "id": 330,
+  "text": "he was the target, and she got closer than anyone was ever meant to.",
+  "visual": "A shadowy female figure in dark blazer leans toward Jensen's silhouette; a spotlight narrows on them.",
+  "dramatized": false
+ },
+ {
+  "id": 331,
+  "text": "On the eighth of November, Jensen wrote to his staff: he owed his family and all of them an apology",
+  "visual": "Close-up of Jensen's hand writing a letter on cream paper; the date reads November 8, ink blotting.",
+  "dramatized": false
+ },
+ {
+  "id": 332,
+  "text": "he was unfaithful to his wife, his actions hurt her and their children, there is no excuse, and he is deeply sorry.",
+  "visual": "A paper family photo frame tipped over on a desk; Jensen's head bowed, shoulders slumped, letter in hand.",
+  "dramatized": false
+ },
+ {
+  "id": 333,
+  "text": "Nvidia's board set up a committee of independent directors with outside lawyers",
+  "visual": "A boardroom with five independent directors in grey suits around a long table; outside lawyers hold paper folders.",
+  "dramatized": false
+ },
+ {
+  "id": 334,
+  "text": "which so far sees no reason to believe national security or NVIDIA secrets were compromised.",
+  "visual": "Lawyers in navy suits review stacked documents, shaking heads; a paper seal reads 'No Security Breach Found'.",
+  "dramatized": false
+ },
+ {
+  "id": 335,
+  "text": "And here is where his story reaches your wallet",
+  "visual": "A brown paper wallet opens; a small NVIDIA stock certificate slides out toward the viewer.",
+  "dramatized": false
+ },
+ {
+  "id": 336,
+  "text": "Nvidia is now about eight dollars of every hundred in an S&P 500 index fund.",
+  "visual": "A paper pie chart: eight of one hundred dollars highlighted green; label reads 'NVIDIA in S&P 500'.",
+  "dramatized": false
+ },
+ {
+  "id": 337,
+  "text": "If you have a retirement account, you probably own a slice of him.",
+  "visual": "A paper 401(k) statement with a small NVIDIA logo circled in red; a hand points at it.",
+  "dramatized": false
+ },
+ {
+  "id": 338,
+  "text": "\"Wait \u2014 I own Nvidia?\"",
+  "visual": "Close-up of a surprised viewer character, eyes wide, asking 'Wait \u2014 I own Nvidia?'",
+  "dramatized": true
+ },
+ {
+  "id": 339,
+  "text": "\"Everybody owns Nvidia.\"",
+  "visual": "A wide crowd of plain grey figures, all holding tiny paper NVIDIA stock certificates, saying 'Everybody owns Nvidia.'",
+  "dramatized": true
+ },
+ {
+  "id": 340,
+  "text": "And one scary headline from China can move it hard.",
+  "visual": "A newspaper headline reads 'China Scare'; below, a red stock line plunges off a paper cliff.",
+  "dramatized": false
+ },
+ {
+  "id": 341,
+  "text": "In January 2025, a Chinese AI lab called DeepSeek shocked Wall Street.",
+  "visual": "A paper office building labeled DeepSeek with a Chinese flag; Wall Street traders in grey suits gasp, clutching papers.",
+  "dramatized": false
+ },
+ {
+  "id": 342,
+  "text": "\"A Chinese lab built a cheap AI.\"",
+  "visual": "A paper AI chip with a small price tag reading '$6M'; a Chinese lab logo stamped on its side.",
+  "dramatized": true
+ },
+ {
+  "id": 343,
+  "text": "\"We just lost five hundred and eighty-nine billion dollars.\"",
+  "visual": "A huge paper ticker displays -$589,000,000,000; traders' paper faces are pale with shock.",
+  "dramatized": true
+ },
+ {
+  "id": 344,
+  "text": "\"How much is that?\"",
+  "visual": "A viewer character tilts their head, confused, asking 'How much is that?'",
+  "dramatized": true
+ },
+ {
+  "id": 345,
+  "text": "\"About seventeen hundred dollars for every person in America.\"",
+  "visual": "A paper calculation: $589 billion divided by 340 million; a small figure holds $1,700 in cash.",
+  "dramatized": true
+ },
+ {
+  "id": 346,
+  "text": "It was the biggest one-day loss in market history.",
+  "visual": "A towering paper graph with a vertical cliff drop; the date reads January 27, 2025, at the bottom.",
+  "dramatized": false
+ },
+ {
+  "id": 347,
+  "text": "Two weeks later, Jensen walks onto a stage in Washington \u2014 the same city as the people who never told him. And Alice Huang?",
+  "visual": "Jensen in black leather jacket walks onto a paper stage in Washington; a spotlight shines; Alice's silhouette is gone.",
+  "dramatized": false
+ },
+ {
+  "id": 348,
+  "text": "Gone from Megaspeed, her name taken off its company papers.",
+  "visual": "A paper company document has Alice Huang's name scratched out with black ink; a stamp reads 'Removed'.",
+  "dramatized": false
+ },
+ {
+  "id": 349,
+  "text": "Nobody has said where she is.",
+  "visual": "An empty chair with a single paper question mark floating above it; a door ajar in the background.",
+  "dramatized": false
+ },
+ {
+  "id": 350,
+  "text": "Go back to that dinner in Singapore.",
+  "visual": "A Singapore restaurant table with paper lanterns; two chairs, one occupied by Jensen, one empty.",
+  "dramatized": false
+ },
+ {
+  "id": 351,
+  "text": "The chair next to Jensen is empty now. We make friends.",
+  "visual": "Close-up of the empty chair beside Jensen; a napkin folded into a paper heart lies on the plate.",
+  "dramatized": false
+ },
+ {
+  "id": 352,
+  "text": "America watched her at his table for almost two years, and never told him.",
+  "visual": "A security camera angle from above: Alice sits beside Jensen at dinner for nearly two years; officials watch the screen.",
+  "dramatized": false
+ },
+ {
+  "id": 353,
+  "text": "So who is pulling up a chair next to the people who build America's AI tonight?",
+  "visual": "A grey-suited figure pulls out a chair at a table of AI builders; all turn to look, curious.",
+  "dramatized": false
+ },
+ {
+  "id": 354,
+  "text": "Jensen ended his letter like this: \"I love our country and our company.",
+  "visual": "Close-up of Jensen's handwritten letter: 'I love our country and our company.' The ink is neat and steady.",
+  "dramatized": false
+ },
+ {
+  "id": 355,
+  "text": "I am proud and grateful to be an American.\"",
+  "visual": "Jensen stands before a paper American flag, hand on chest, letter folded in his pocket; warm cream light glows.",
+  "dramatized": false
+ }
+]
