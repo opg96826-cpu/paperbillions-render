@@ -5,20 +5,15 @@
 // (355 shots, one per narration line). Never edit the shot list here — edit
 // scenes.json and this file picks it up.
 //
-// TIMING: one timing source, no code change needed to re-time.
-//   1. If ~/workspace/remotion/public/paperbillions/timings.json exists, it is
-//      used (see paperBillionsMetadata() in PaperBillionsRecreate.tsx, which
-//      reads that file at render time). Accepted shapes:
-//        { "1": 6.8, "2": 5.2, ... }            — seconds per shot id
-//        { "durations": { "1": 6.8, ... } }    — same, nested
-//        [ { "id": 1, "duration": 6.8 }, ... ]  — seconds per shot
-//        [ { "id": 1, "start": 0, "end": 6.8 }, ... ] — start/end seconds
-//      Any shot missing from the file falls back to the estimate below.
-//   2. Otherwise every line is estimated from its word count at 160 wpm,
-//      with a 1.0s (25-frame) floor so two-word lines stay readable.
-//
-// Drop the real timings file in and re-render — every shot re-times itself.
+// TIMING: one timing source, statically bundled — no runtime fs read.
+//   src/timings.json holds the REAL VO-aligned per-shot seconds
+//   ({ "1": 6.8, ... }). It is imported at build time and bundled into the
+//   composition, so the bundled render CANNOT silently fall back to the
+//   160-wpm estimates below. REAL_DURATIONS throws loudly at import time
+//   if any shot is missing or the total is not exactly 19,446 frames.
+//   Estimates remain only as a reference for re-timing work.
 import scenesJson from './scenes.json';
+import timingsJson from './timings.json';
 
 export type Shot = {
   id: number;
@@ -95,6 +90,25 @@ export function totalFrames(durations: number[]): number {
 
 export const ESTIMATED_DURATIONS: number[] = estimatedDurations();
 export const ESTIMATED_TOTAL_FRAMES: number = totalFrames(ESTIMATED_DURATIONS);
+
+// ---------------- REAL TIMINGS — STATICALLY BUNDLED ----------------
+// timings.json is imported at build time (see import above), so it is part
+// of the bundle — no runtime fs read, no silent estimate fallback. Throws
+// loudly at import time if any shot is missing or the total is wrong.
+export const REAL_DURATIONS: number[] = (() => {
+  const map = timingsJson as Record<string, number>;
+  const missing = SHOTS.filter((s) => typeof map[String(s.id)] !== 'number');
+  if (missing.length > 0) {
+    throw new Error(`[paperbillions] timings.json missing shots: ${missing.map((s) => s.id).join(',')}`);
+  }
+  const durs = durationsFromRealTimings(map);
+  const total = totalFrames(durs);
+  if (total !== 19446) {
+    throw new Error(`[paperbillions] real timings total ${total} frames, expected 19446`);
+  }
+  return durs;
+})();
+export const REAL_TOTAL_FRAMES = 19446;
 
 // ---------------- TEMPLATE CLASSIFICATION ----------------
 // Maps each shot's visual description (+ narration text) to a reusable SVG

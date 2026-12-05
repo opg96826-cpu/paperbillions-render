@@ -5,17 +5,17 @@
 // drop the finished recording at public/paperbillions/vo-full.wav, set
 // VO_FILE to 'paperbillions/vo-full.wav', and the full VO attaches on frame 0.
 //
-// TIMING: durations come from props (calculateMetadata reads
-// public/paperbillions/timings.json when it exists, else estimates at
-// 160 wpm). No code change needed to re-time.
+// TIMING: durations come from props (calculateMetadata returns the
+// statically bundled REAL_DURATIONS from paperBillionsData.ts — the real
+// VO-aligned timings, imported at build time). No fs read, no estimate
+// fallback anywhere in this file.
 import React from 'react';
 import {AbsoluteFill, Audio, interpolate, Series, staticFile, useCurrentFrame} from 'remotion';
 import {
   SHOTS,
-  ESTIMATED_DURATIONS,
-  ESTIMATED_TOTAL_FRAMES,
+  REAL_DURATIONS,
+  REAL_TOTAL_FRAMES,
   FPS,
-  durationsFromRealTimings,
   totalFrames,
   classifyTemplate,
   shotCharacter,
@@ -26,8 +26,8 @@ import {
 // ============ VO ATTACH POINT — user's own recording, attached ============
 // The finished full-length recording lives at
 //   ~/workspace/remotion/public/paperbillions/vo-full.wav
-// (user's own voiceover, 777.8s) and attaches on frame 0. Timings come from
-// public/paperbillions/timings.json via paperBillionsMetadata().
+// (user's own voiceover, 777.8s) and attaches on frame 0. Timings are the
+// statically bundled REAL_DURATIONS (src/timings.json) via paperBillionsMetadata().
 const VO_FILE: string | null = 'paperbillions/vo-full.wav';
 // =============================================================================
 
@@ -1020,7 +1020,7 @@ const ShotView: React.FC<{shot: Shot; index: number; durationInFrames: number}> 
 export type PaperBillionsProps = {durations?: number[]};
 
 export const PaperBillionsRecreate: React.FC<PaperBillionsProps> = ({durations}) => {
-  const durs = durations && durations.length === SHOTS.length ? durations : ESTIMATED_DURATIONS;
+  const durs = durations && durations.length === SHOTS.length ? durations : REAL_DURATIONS;
   const frame = useCurrentFrame();
   const total = totalFrames(durs);
   const progress = total > 0 ? frame / total : 0;
@@ -1046,24 +1046,18 @@ export const PaperBillionsRecreate: React.FC<PaperBillionsProps> = ({durations})
 };
 
 // ---------------- METADATA / TIMING SOURCE ----------------
-// Runs at render time (Node). If public/paperbillions/timings.json exists it
-// is THE timing source; otherwise the 160-wpm estimate is used. Dropping the
-// file in later re-times every shot with no code change.
+// Durations are the statically bundled REAL_DURATIONS (VO-aligned timings
+// imported at build time). There is NO runtime fs read and NO estimate
+// fallback — if the bundled total is not exactly 19,446 frames, this throws
+// and the render fails loudly instead of silently rendering at estimate pace.
 export async function paperBillionsMetadata(): Promise<{durationInFrames: number; props: PaperBillionsProps}> {
-  let durations = ESTIMATED_DURATIONS;
-  try {
-    const fs = await import('fs');
-    const path = await import('path');
-    const timingsPath = path.join(process.cwd(), 'public', 'paperbillions', 'timings.json');
-    if (fs.existsSync(timingsPath)) {
-      const parsed = JSON.parse(fs.readFileSync(timingsPath, 'utf-8'));
-      durations = durationsFromRealTimings(parsed);
-    }
-  } catch {
-    // Missing/unreadable timings file → fall back to the estimate.
+  const durations = REAL_DURATIONS;
+  const total = totalFrames(durations);
+  if (total !== 19446) {
+    throw new Error(`[paperbillions] real timings total ${total} frames, expected 19446 — refusing to render`);
   }
-  return {durationInFrames: totalFrames(durations), props: {durations}};
+  return {durationInFrames: total, props: {durations}};
 }
 
 export const PAPER_BILLIONS_FPS = FPS;
-export const PAPER_BILLIONS_FRAMES = ESTIMATED_TOTAL_FRAMES; // estimate; real total comes from paperBillionsMetadata
+export const PAPER_BILLIONS_FRAMES = REAL_TOTAL_FRAMES;
